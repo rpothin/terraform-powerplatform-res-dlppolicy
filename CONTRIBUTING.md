@@ -2,39 +2,20 @@
 
 Thank you for your interest in contributing to this project! We appreciate your enthusiasm.
 
-## Current Status
-
-This project is in its **early stages**. We are not yet accepting code contributions while we establish:
-
-- Coding guidelines and style standards
-- Testing requirements and patterns
-- Code review processes
-- CI/CD pipeline maturity
-
-## How You Can Help Today
-
-Even though we're not accepting code contributions yet, there are several ways you can participate:
+## How to Participate
 
 | Channel                                 | Use For                                                        |
 | --------------------------------------- | -------------------------------------------------------------- |
-| [GitHub Issues](../../issues)           | Report bugs, suggest features                                  |
-| [GitHub Discussions](../../discussions) | General conversations, ideas, community support, ask questions |
+| [GitHub Discussions](https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/discussions) | Questions, ideas, and community support |
+| [GitHub Issues](https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/issues) | Actionable bug reports and proposals |
 
-### Filing Issues
+Start an idea in Discussions; once it is actionable, it can become an issue. For security vulnerabilities, use the private process in [SECURITY.md](SECURITY.md).
 
-- **Bug reports**: Use the [bug report template](../../issues/new?template=bug_report.yml)
-- **Feature requests**: Use the [feature request template](../../issues/new?template=feature_request.yml)
+For an actionable issue, use the [bug report](https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/issues/new?template=bug_report.yml) or [feature request](https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/issues/new?template=feature_request.yml) template.
 
-## When Will Code Contributions Open?
+## Pull Requests
 
-We plan to open code contributions once the following are in place:
-
-1. Documented coding standards and style guide
-2. Comprehensive test coverage requirements
-3. Established code review workflow
-4. Mature CI/CD pipelines
-
-We will update this file and announce when code contributions are welcome. Watch this repository to stay informed.
+Community implementation pull requests are not invited. The maintainer retains implementation control, including work assisted by AI and automated maintenance pull requests.
 
 ## Code of Conduct
 
