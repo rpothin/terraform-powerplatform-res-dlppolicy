@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/discussions
+    about: Ask questions or discuss an early idea.
+  - name: Report a security vulnerability
+    url: https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/security/advisories/new
+    about: Report vulnerabilities privately, not in a public issue.

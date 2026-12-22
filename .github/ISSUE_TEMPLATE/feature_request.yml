@@ -1,11 +1,11 @@
 name: Feature Request
-description: Suggest a new feature or enhancement
+description: Propose an actionable feature or enhancement
 labels: ["enhancement"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for suggesting a feature! Please describe your idea below.
+        For early ideas or questions, start a [discussion](https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/discussions). Use this form for an actionable proposal.
 
   - type: textarea
     id: description

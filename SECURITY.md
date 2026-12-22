@@ -14,7 +14,7 @@ If you discover a security vulnerability in this module, please report it respon
 ### How to Report
 
 1. **Do NOT open a public issue** for security vulnerabilities.
-2. Email the maintainer directly at the address listed in [MAINTAINERS.md](MAINTAINERS.md), or use [GitHub's private vulnerability reporting](../../security/advisories/new).
+2. Use [GitHub's private vulnerability reporting](https://github.com/rpothin/terraform-powerplatform-res-dlppolicy/security/advisories/new). If it is unavailable, email the maintainer privately at [raphael.pothin@gmail.com](mailto:raphael.pothin@gmail.com).
 3. Include:
    - Description of the vulnerability
    - Steps to reproduce
